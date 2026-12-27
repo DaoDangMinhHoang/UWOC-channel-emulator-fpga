@@ -810,6 +810,8 @@ Engineering, Hanoi University of Science and Technology (HUST)**, under project 
 Dao Dang Minh Hoang, Le Cong Khanh, Ha Duyen Hung, Duong Nam Khanh, and Ha Duyen Trung (corresponding
 author).
 
+© 2026 IEEE. Figures and tables reproduced from the RIVF 2026 paper are posted here for academic and personal use. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, including reprinting or republishing this material for advertising or promotional purposes, resale, or redistribution.
+
 ```bibtex
 @inproceedings{hoang2026uwocqkd,
   title     = {Development of a Single-FPGA BB84 QKD Testbed with Synthesizable
